@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample_Forest_ChiangMai"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [98.8800, 18.7800],
+            [98.9100, 18.7800],
+            [98.9100, 18.8100],
+            [98.8800, 18.8100],
+            [98.8800, 18.7800]
+          ]
+        ]
+      }
+    }
+  ]
+}
